@@ -1,0 +1,28 @@
+{
+  "name": "realtime-chat-socketio",
+  "version": "1.0.0",
+  "description": "Authenticated real-time chat with Socket.IO: JWT handshake auth, room membership checks, typing indicators, message sanitising and per-socket rate limiting.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.1",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^22.10.5",
+    "socket.io-client": "^4.8.1",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  },
+  "keywords": ["socket.io", "websocket", "chat", "realtime", "jwt", "typescript"],
+  "author": "Siradj Belmili (https://siradjbelmili.github.io)",
+  "license": "MIT"
+}
